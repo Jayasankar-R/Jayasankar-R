@@ -5,143 +5,123 @@
 <h1 align="center">Jayasankar R</h1>
 
 <h3 align="center">
-Full-Stack Engineer • DevOps Engineer • AI Builder • Embedded Systems Enthusiast
+Full Stack Engineer • Real-Time Systems • AI Pipelines • Cloud & DevOps
 </h3>
 
 <p align="center">
-Building scalable software, cloud-native infrastructure, AI-powered applications, and embedded systems.
+I ship production features end to end, from React UIs and TypeScript/Node.js APIs to PostgreSQL/Redis data layers and Docker/AWS deployments.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/jayasankar-r/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:jayasankarr.mec@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://github.com/Jayasankar-R/portfolio"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=gnubash&logoColor=white"/></a>
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a Software Engineer with 2+ years of professional experience building scalable backend systems, cloud-native platforms, AI-powered applications, and embedded solutions.
+I'm a **Full Stack Engineer with 3+ years of experience**, based in **Bengaluru, India**. I take ambiguous requirements through API design, data modeling, UI, testing and deployment.
 
-My experience spans:
-
-* 🚀 Full-Stack Development
-* ☁️ Cloud & DevOps Engineering
-* 🤖 AI & RAG Applications
-* ⚡ Embedded Systems Development
-* 📊 Database Optimization
-* 🔄 Distributed Systems & Event-Driven Architecture
-
-I enjoy working across the entire technology stack—from designing APIs and optimizing databases to deploying Kubernetes workloads and building AI-native applications.
+* ⚡ **Real-time, event-driven products**: Socket.IO order dispatch, rider state machines, GPS sync and geofencing
+* 🤖 **AI-powered workflows**: turning unstructured WhatsApp messages into validated, structured JSON with the OpenAI API and n8n
+* 🛡️ **Reliability first**: idempotent workflows, retries, graceful failure recovery, caching (**−14% API response time**) and observability
+* ☁️ **Cloud & delivery**: Kubernetes on AWS EKS, Helm, ArgoCD and GitHub Actions, with zero-downtime releases
+* 🔌 **Embedded roots**: B.Tech in Electrical & Electronics Engineering, and still building with hardware
 
 ---
 
-## 🎯 Current Focus
+## 💼 Experience
 
-* AI Agents & Autonomous Workflows
-* Retrieval-Augmented Generation (RAG)
-* Cloud-Native Infrastructure
-* Kubernetes & Platform Engineering
-* Distributed Systems
-* Event-Driven Architectures
-* Embedded & Automotive Software
+| Role | Company | When | Highlights |
+|---|---|---|---|
+| **Full Stack Developer** (Freelance) | Carelatitude | Oct 2026 – Present | Healthcare platform linking hospitals in Kerala with patients in New Zealand. React UI, Spring Boot APIs |
+| **Full Stack Engineer** (Freelance) | Cheero | Apr – Sep 2026 | Quick-commerce backend, AI WhatsApp ordering, Socket.IO dispatch, Cashfree payments |
+| **Full-Stack Engineer** | Onfuturesites | Nov 2025 – Apr 2026 | Fastify/TypeScript APIs, PostgreSQL + Prisma, tested and Dockerized releases |
+| **DevOps Engineer** (Freelance) | Self-Employed | Jun – Oct 2025 | AWS EKS, Helm, ArgoCD CI/CD, Prometheus/Grafana/Loki observability |
+| **Software Engineer** | Captain Fresh | Aug 2023 – Apr 2025 | ERP microservices in TypeScript, Go and Spring Boot. RBAC, idempotent workflows, −14% latency |
+
+---
+
+## 🚀 Featured Projects
+
+### 🌾 GoFarm — Backend for an AI Agriculture Assistant
+Dockerized Node.js/MongoDB APIs with RBAC and Redis-compatible caching. HuggingFace Transformers and RAG pipelines give context-aware recommendations, with guardrails, async ingestion and retries.
+`Node.js` `Express` `Python` `MongoDB` `Redis` `Docker` `RAG`
+
+### 🖥️ Terminal Portfolio
+An interactive terminal-style portfolio with typed commands, a 3D section wheel, six themes, and opt-in **webcam hand tracking** (MediaPipe): point to move, pinch to click.
+`React` `TypeScript` `MediaPipe` `Canvas`
+
+### 🔐 SpringSentinel
+A secure REST API with JWT authentication and role-based authorization in Spring Security, plus layered CRUD on JPA and MySQL.
+`Spring Boot` `Spring Security` `JWT` `MySQL`
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Programming Languages
+**Languages**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,java,go,c" />
-</p>
+<p><img src="https://skillicons.dev/icons?i=ts,js,java,go,py,c" /></p>
 
-### Backend Development
+**Backend**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,spring,fastapi" />
-</p>
+<p><img src="https://skillicons.dev/icons?i=nodejs,express,spring,graphql" /></p>
 
-### Frontend Development
+**Frontend**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" />
-</p>
+<p><img src="https://skillicons.dev/icons?i=react,html,css" /></p>
 
-### Databases
+**Data**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb" />
-</p>
+<p><img src="https://skillicons.dev/icons?i=postgres,redis,mongodb,prisma,firebase" /></p>
 
-### Cloud & DevOps
+**Cloud, DevOps & Observability**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions" />
-</p>
+<p><img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,prometheus,grafana" /></p>
 
-### Tools & Platforms
+**Tools**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,postman,vscode" />
-</p>
+<p><img src="https://skillicons.dev/icons?i=git,github,linux,postman,vscode" /></p>
+
+Also: Fastify · Socket.IO · Sequelize · Helm · ArgoCD · Loki · Fluent Bit · OpenAI API · n8n · HuggingFace · React Native
 
 ---
 
-## 🚀 Core Expertise
-
-- Backend Engineering (Node.js, Spring Boot)
-- Cloud & DevOps (AWS, Kubernetes, ArgoCD)
-- AI Applications & RAG Systems
-- PostgreSQL Performance Optimization
-- Distributed Systems & Event-Driven Architecture
-- Embedded Systems & Firmware Development
-
-## 📈 Engineering Interests
+## 📈 Where I Spend My Time
 
 ```text
-Backend Engineering        ████████████████████ 95%
-Cloud & DevOps            ██████████████████░ 90%
-System Design             █████████████████░░ 85%
-AI & RAG Applications     ████████████████░░░ 80%
-Frontend Development      ███████████████░░░░ 75%
-Embedded Systems          ██████████████░░░░░ 70%
+Backend & APIs            ████████████████████ 95%
+Real-Time & Event-Driven  ██████████████████░░ 90%
+Cloud & DevOps            ██████████████████░░ 90%
+AI Pipelines & RAG        ████████████████░░░░ 80%
+Frontend (React)          ███████████████░░░░░ 75%
+Embedded Systems          ██████████████░░░░░░ 70%
 ```
+
+---
+
+## 🎓 Education
+
+* **Indian Institute of Technology, Kharagpur**: Executive PG Program, AI-Native Software Engineering *(Jun 2026 – Present)*
+* **Govt. Model Engineering College, Kerala**: B.Tech, Electrical & Electronics Engineering *(2019 – 2023)*
 
 ---
 
 ## 🌱 Currently Learning
 
-* Advanced System Design
-* AI Agent Architectures
-* Event-Driven Systems
-* Automotive Embedded Software
-* Cloud-Native Security
-* Platform Engineering
+* AI agent architectures and autonomous workflows
+* Advanced system design
+* Cloud-native security and platform engineering
+* Automotive embedded software
 
 ---
 
 ## 🤝 Open To
 
-* Software Engineering Opportunities
-* Backend Engineering Roles
-* Platform & DevOps Engineering
-* AI Engineering Opportunities
-* Open Source Contributions
-* Technical Collaborations
-
----
-
-## 📫 Connect With Me
-
-<p align="left">
-<a href="https://github.com/Jayasankar-R">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://linkedin.com/in/jayasankar-r-078a65210">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:jayasankarr.mec@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-</p>
+Full stack, backend, platform/DevOps and AI engineering roles, freelance builds, and open source collaborations.
 
 ---
 
